@@ -3,3 +3,50 @@
 @media(min-width:1500px){.hero{gap:100px}}@media(max-width:1150px){.site-header{flex-wrap:wrap;padding:18px 32px}.menu-toggle{display:block;border:1px solid var(--line);background:none;padding:8px 15px}.site-nav{display:none;width:100%;flex-direction:column;align-items:stretch;gap:0}.site-nav.is-open{display:flex}.site-nav a{padding:12px}.hero{gap:40px}.hero-photo img{height:500px}.lesson-list{grid-template-columns:repeat(2,1fr)}.lesson-row:nth-child(2){border-right:0}.lesson-row:nth-child(-n+2){border-bottom:1px solid var(--line)}.recording-grid,.about-grid,.discography-grid,.studio-grid,.lesson-schedule-grid,.faq-section{gap:50px}}@media(max-width:760px){html{scroll-padding-top:100px}.shell{width:calc(100% - 40px)}.site-header{padding:15px 20px}.brand-symbol{width:38px;height:38px;font-size:30px}.wordmark{font-size:15px}.wordmark span{font-size:9px}.hero{grid-template-columns:1fr;padding-block:48px;gap:35px}.hero .kicker{font-size:10px}h1{font-size:clamp(58px,11vw,78px)}h2{font-size:46px}.hero-copy{font-size:17px}.hero-actions{gap:22px;flex-wrap:wrap}.hero-photo img{height:440px}.hero-photo figcaption{font-size:10px}.credential-grid{grid-template-columns:1fr 1fr;gap:25px;padding-block:25px}.credential-grid p:nth-child(2){border:0}.credential-grid strong{font-size:23px}.section{padding-block:65px}.lesson-row{padding:25px 20px}.lesson-row h3{font-size:29px}.lesson-index{margin-bottom:20px}.section-tail{align-items:flex-start;flex-direction:column}.recording-grid,.about-grid,.discography-grid,.studio-grid,.lesson-schedule-grid,.faq-section,.enrollment-head,.recording-contact{grid-template-columns:1fr;gap:30px}.recording-grid .section-intro{max-width:none}.about-signature{margin-top:20px}.studio-gallery{grid-template-columns:1fr;gap:30px;margin-top:35px}.studio-gallery figure:last-child{padding-top:0}.studio-gallery figure:last-child img{aspect-ratio:4/3}.studio-gallery figcaption{font-size:11px}.lesson-schedule-grid>div:first-child{padding:35px}.recording-contact{padding-bottom:35px;margin-bottom:45px}.recording-contact h2{grid-row:auto}.recording-contact p{margin-bottom:0}.enrollment-head h2{margin-bottom:0}.site-footer{flex-direction:column;gap:25px}.footer-links{align-items:flex-start}.mms-embed iframe{height:1100px}}@media(max-width:380px){.lesson-list{grid-template-columns:1fr}.lesson-row{border-right:0;border-bottom:1px solid var(--line)}.hero-photo img{height:370px}.brand{gap:8px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 
 .studio-logo{display:block;height:auto}.studio-logo.header-logo{width:159.5px}.studio-logo.footer-logo{width:154px}@media(max-width:760px){.studio-logo.header-logo{width:132px}}
+
+.footer-socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+
+.footer-socials a {
+  color: var(--ink);
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-socials a:hover {
+  color: var(--accent);
+}
+
+.header-socials {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.header-socials a {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+}
+
+.header-socials svg {
+  width: 19px;
+  height: 19px;
+}
+
+@media (max-width: 1150px) {
+  .header-socials {
+    margin-top: 8px;
+  }
+
+  .header-socials a {
+    width: 44px;
+    height: 44px;
+  }
+}
